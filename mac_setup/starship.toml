@@ -1,0 +1,55 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+format = """
+$time\
+$git_branch\
+$username\
+$directory\
+$nodejs\
+$rust\
+$golang\
+$php\
+$character"""
+
+[time]
+disabled = false
+style = "fg:#ff00ff"
+time_format = "%c"
+format = '[ $time ]($style)'
+
+[git_branch]
+style = "bg:#b7b782"
+format = '[ $branch ]($style)'
+
+[username]
+disabled = false
+style_user = "fg:#00ff00"
+style_root = "fg:#00ff00"
+show_always = true
+format = "[ $user]($style) @"
+
+[directory]
+style = "fg:#00ff00"
+format = "[ $path ]($style)"
+truncation_length = 2
+truncation_symbol = "…/"
+
+[nodejs]
+symbol = "Node"
+style = "bg:#212736"
+format = '[[$symbol ($version) ](fg:#769ff0 bg:#212736)]($style)'
+
+[rust]
+symbol = "Rust"
+style = "bg:#212736"
+format = '[[$symbol ($version) ](fg:#769ff0 bg:#212736)]($style)'
+
+[golang]
+symbol = "Go"
+style = "bg:#212736"
+format = '[[$symbol ($version) ](fg:#769ff0 bg:#212736)]($style)'
+
+[php]
+symbol = "PHP"
+style = "bg:#212736"
+format = '[[$symbol ($version) ](fg:#769ff0 bg:#212736)]($style)'
