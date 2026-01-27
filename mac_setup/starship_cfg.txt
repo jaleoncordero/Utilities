@@ -1,0 +1,2 @@
+# starship cfg: added to .zshrc via `make install-starship`
+eval "$(starship init zsh)"
